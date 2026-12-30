@@ -1,0 +1,73 @@
+{
+  "version": "cornbread-redesign-20261218",
+  "publicationApproved": false,
+  "method": "Original source-pixel selection only; private derivatives",
+  "assets": [
+    {
+      "id": "court",
+      "source": "01_court_newspaper_cornbread_1965.webp",
+      "sourceSha256": "d7aa2e509578fa1f501f1db115e4eb9c1ff130b1b2eb0e4b20ab4193631abded",
+      "sourceDimensions": [
+        360,
+        500
+      ],
+      "output": "court-marks.rgba.png",
+      "sha256": "bcedacd9876c47fdd355c069541d64a2e7ea89049f6118419b951bc0a804092d",
+      "width": 584,
+      "height": 204,
+      "halo": {
+        "file": "court-halo.png",
+        "sha256": "569cc5ca15ffdebd743505b7967cb418cf1f2f6eae52b6d1f41916df346227fb",
+        "width": 602,
+        "height": 222,
+        "padding": 9
+      },
+      "notes": "Two original ink groups; internal arrangement intact. Thin printed newspaper removed conservatively. No new strokes.",
+      "publicationApproved": false
+    },
+    {
+      "id": "map",
+      "source": "02_transit_stop_sign_cornbread_1965.webp",
+      "sourceSha256": "f86579b2f3e3006e2cee2d3e8f97b954918e12da92340cb7ecf0ad20880638b7",
+      "sourceDimensions": [
+        360,
+        360
+      ],
+      "output": "map-marks.rgba.png",
+      "sha256": "b574ed258630dfef8a44978ae1552615c58656948a0bda726fd24657b5ad6f95",
+      "width": 322,
+      "height": 323,
+      "halo": {
+        "file": "map-halo.png",
+        "sha256": "77680ccac5a67b17997d8e91d7793720d01b3418bb51cfe6f7c7868c12815f6d",
+        "width": 340,
+        "height": 341,
+        "padding": 9
+      },
+      "notes": "Original red/white/black face; background outside octagon removed. No recreated letters.",
+      "publicationApproved": false
+    },
+    {
+      "id": "postal",
+      "source": "03_school_cornbread_philly.webp",
+      "sourceSha256": "77dd330973cb2a9b2368b99ac998b87b521f4f7399a75354928507ed9445689b",
+      "sourceDimensions": [
+        360,
+        264
+      ],
+      "output": "postal-marks.rgba.png",
+      "sha256": "6198e4da90c0b39f217688fcc4f07e87dfab512124b9ba0d17470799d7a5a002",
+      "width": 315,
+      "height": 243,
+      "halo": {
+        "file": "postal-halo.png",
+        "sha256": "e135299dfc57ed83f33fdc1aa0f330d4761eb3ff5149ec04b0bc6653660cdc1e",
+        "width": 333,
+        "height": 261,
+        "padding": 9
+      },
+      "notes": "Original black crown, drips and PHILLY. Source top crop remains incomplete; frame/background removed.",
+      "publicationApproved": false
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+#boarding{display:none!important}
+#hud,#meet,#way,#station{transition:opacity .8s}
+[data-departure] :is(#hud,#meet,#way),[data-departure=empty] #station{opacity:0;visibility:hidden;pointer-events:none;transition:opacity .8s,visibility 0s .8s}
+body[data-departure=true] #sound:not(:focus-visible):not(:hover){opacity:0;transition:opacity .9s}
+body[data-departure=empty] :is(#sound,#caption){display:none}
+[data-departure] #replay{display:none}
+@media(prefers-reduced-motion:reduce){[data-departure] *{transition:none!important}}

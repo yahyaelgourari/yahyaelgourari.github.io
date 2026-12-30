@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>The Unfinished City · GRAFFITI 71</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../cornbread-city/car.css"><link rel="stylesheet" href="rail.css">
+<body data-phase="ready">
+<canvas id="world" tabindex="0" aria-label="Illustrated subway carriage. Select a rider, door or can, or use the carriage views."></canvas>
+<div id="travel-veil"></div>
+<div id="hud">
+ <div class="identity">GRAFFITI <i>71</i><span id="part">02 / Names in Motion</span><details id="follow"><summary><span>Follow the Ink</span><b id="count" aria-live="polite"></b><span id="dots" aria-hidden="true"></span><span id="next"></span></summary><div id="list"></div></details></div>
+ <button id="near" hidden></button>
+ <div id="invitation"><output id="status">Preparing the carriage…</output><button id="cancel" hidden>Cancel</button></div>
+</div>
+<section id="boarding" aria-labelledby="chapter">
+ <div class="imprint">GRAFFITI <i>71</i>　/　NEW YORK</div>
+ <h1 id="chapter">Names<br>in Motion</h1>
+ <button id="board" disabled>Preparing the carriage…</button>
+</section>
+<div id="registration" aria-hidden="true"></div>
+<button id="skipFilm" hidden>Skip opening →</button>
+<button id="study" hidden>Step onto the platform →</button>
+
+   <div id="way" role="status">Follow the written columns to your right · Drag or use arrows to look · Tap paving or press Enter to travel</div>
+   <footer>
+ <nav id="views" aria-label="Carriage views" inert>
+  <button data-eye="0">Aisle</button><button data-eye="2">Window</button><button data-eye="7">Bench</button>
+  <button data-eye="3">Newspaper</button><button data-eye="5">Passenger</button><button data-eye="4">Right door</button><button data-eye="8">Left door</button>
+ </nav>
+</footer>
+<div id="station">
+ <button id="sound" aria-haspopup="dialog" aria-label="Audio &amp; CC, playback and settings" disabled>Audio &amp; CC</button>
+ <output id="caption" aria-live="off"></output>
+</div>
+<dialog id="encounter" aria-labelledby="title">
+ <article id="record"><button id="close" aria-label="Return to carriage">×</button><div id="body"></div></article>
+</dialog>
+<dialog id="preferences" aria-labelledby="prefs-title">
+ <header><h2 id="prefs-title">Playback</h2><button id="back" aria-label="Close settings">×</button></header>
+ <div class="switches">
+  <button id="play" disabled>Loading</button><button id="mute">Mute</button>
+  <button id="captions" aria-pressed="false">Captions</button>
+ </div>
+ <label>Volume <input type="range" min="0" max="1" step=".05" value="1" id="volume"></label>
+ <label><input id="motion" type="checkbox"> Reduced motion</label>
+ <details><summary>Narration &amp; transcript</summary><p id="transcript"></p><button id="replay">Replay sequence</button><button id="again">Replay opening</button></details>
+ <small id="storage" hidden>Storage unavailable. Progress lasts until reload.</small>
+ <button id="erase" hidden>Erase my private name…</button>
+</dialog>
+<section id="painting" hidden aria-label="Your name in motion">
+ <button id="paint-leave" class="exit">Back to car ×</button>
+ <form id="alias-form" hidden>
+  <label for="alias">What name would you leave?</label>
+  <input id="alias" maxlength="10" autocomplete="off" spellcheck="false" aria-describedby="format">
+  <small id="format">Private to this tab. Use 1–10 letters (A–Z), digits, dots or dashes.</small>
+  <canvas id="preview" hidden aria-label="Lettering preview"></canvas>
+  <button disabled id="carry">Paint this name ↗</button>
+ </form>
+ <output id="paint-cue"></output>
+ <div id="paint-bar" class="paint-bar" hidden>
+  <button id="hold" aria-label="Hold to spray, or hold E" aria-keyshortcuts="E">Hold to spray · E</button>
+  <button id="toggle" class="primary">Start painting</button>
+ </div>
+</section>
+<div inert hidden><span id="guidance"></span><span id="input-help"></span><span id="location"></span><button id="light"></button><select id="quality"></select></div>
+<script type="module" src="rail.js"></script>
+</body></html>
